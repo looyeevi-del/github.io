@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI 行业 · 极简专业模式</title>
+  <meta name="description" content="AI 行业极简高密度专业入口页" />
+  <style>
+    :root {
+      --bg: #0b0f14;
+      --panel: #111827;
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --accent: #60a5fa;
+      --line: #1f2937;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.45;
+      font-size: 13px;
+    }
+    header {
+      border-bottom: 1px solid var(--line);
+      padding: 12px 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    h1 {
+      font-size: 14px;
+      margin: 0;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+    .meta {
+      font-size: 11px;
+      color: var(--muted);
+    }
+    main {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      padding: 16px;
+    }
+    section {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      padding: 10px 12px;
+    }
+    section h2 {
+      font-size: 12px;
+      margin: 0 0 6px;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    li {
+      margin: 4px 0;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 10px 16px;
+      font-size: 11px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AI INDUSTRY / DASHBOARD</h1>
+    <div class="meta">dense · minimal · personal</div>
+  </header>
+
+  <main>
+    <section>
+      <h2>PEOPLE</h2>
+      <ul>
+        <li><a href="https://twitter.com/sama" target="_blank">Sam Altman</a></li>
+        <li><a href="https://www.andrewng.org" target="_blank">Andrew Ng</a></li>
+        <li><a href="https://twitter.com/karpathy" target="_blank">Andrej Karpathy</a></li>
+        <li><a href="https://twitter.com/ylecun" target="_blank">Yann LeCun</a></li>
+        <li><a href="https://hai.stanford.edu/people/fei-fei-li" target="_blank">Fei-Fei Li</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>NEWS</h2>
+      <ul>
+        <li><a href="https://www.technologyreview.com" target="_blank">MIT Tech Review</a></li>
+        <li><a href="https://www.wired.com/tag/artificial-intelligence" target="_blank">Wired / AI</a></li>
+        <li><a href="https://www.leiphone.com" target="_blank">LeiFeng</a></li>
+        <li><a href="https://www.36kr.com" target="_blank">36Kr</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>DEEP</h2>
+      <ul>
+        <li><a href="https://lexfridman.com/podcast/" target="_blank">Lex Fridman</a></li>
+        <li><a href="https://www.youtube.com/@AndrejKarpathy" target="_blank">Karpathy YT</a></li>
+        <li><a href="https://www.analyticsvidhya.com" target="_blank">Analytics Vidhya</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>COMMUNITY</h2>
+      <ul>
+        <li><a href="https://twitter.com/search?q=AI" target="_blank">X / AI</a></li>
+        <li><a href="https://www.reddit.com/r/MachineLearning/" target="_blank">Reddit / ML</a></li>
+        <li><a href="https://www.linkedin.com/feed/" target="_blank">LinkedIn</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>RESEARCH</h2>
+      <ul>
+        <li><a href="https://aiindex.stanford.edu/report/" target="_blank">AI Index</a></li>
+        <li><a href="https://arxiv.org/list/cs.AI/recent" target="_blank">arXiv cs.AI</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <span>GitHub Pages</span>
+    <span>Focus &gt; Noise</span>
+  </footer>
+</body>
+</html>
